@@ -1,0 +1,24 @@
+{
+  "messages": [
+    {
+      "id": "123",
+      "snippet": "Your password expired",
+      "labelIds": ["INBOX", "IMPORTANT"]
+    },
+    {
+      "id": "456",
+      "snippet": "50% sale today",
+      "labelIds": ["INBOX"]
+    },
+    {
+      "id": "789",
+      "snippet": "Security alert: New login",
+      "labelIds": ["INBOX", "IMPORTANT"]
+    },
+    {
+      "id": "101",
+      "snippet": "Your password was changed successfully",
+      "labelIds": ["INBOX", "IMPORTANT"]
+    }
+  ]
+}

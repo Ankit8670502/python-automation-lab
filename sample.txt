@@ -1,0 +1,5 @@
+Python is powerful.
+Python is simple.
+Learning Python is fun.
+File handling is useful.
+Python is everywhere.

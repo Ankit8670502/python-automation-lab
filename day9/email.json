@@ -1,0 +1,22 @@
+[
+    {
+        "sender": "boss",
+        "subject": "Project Update",
+        "body": "Please send the report by 5 PM"
+    },
+    {
+        "sender": "amazon",
+        "subject": "Big Sale",
+        "body": "50% discount on electronics"
+    },
+    {
+        "sender": "friend",
+        "subject": "Weekend Plan",
+        "body": "Let's go for a trip"
+    },
+    {
+        "sender": "bank",
+        "subject": "Account Alert",
+        "body": "Your account password expired"
+    }
+]

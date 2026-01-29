@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Akki",
+        "math": 85,
+        "science": 78,
+        "english": 90
+    },
+    {
+        "name": "Ravi",
+        "math": 70,
+        "science": 88,
+        "english": 75
+    },
+    {
+        "name": "Priya",
+        "math": 92,
+        "science": 95,
+        "english": 89
+    },
+    {
+        "name": "Anjali",
+        "math": 60,
+        "science": 65,
+        "english": 70
+    },
+    {
+        "name": "Karan",
+        "math": 88,
+        "science": 82,
+        "english": 84
+    }
+]
